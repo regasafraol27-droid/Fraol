@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request Grade Review - Student Portal</title>
+</head>
+<body>
+
+    <!-- Header & Main Navigation -->
+    <header>
+        <h1>Grade Review Request</h1>
+        <p>Student: <strong>Abebe Bikila</strong> | ID: <strong>STU-001</strong></p>
+        <nav>
+            <ul>
+                <li><a href="student-dashboard.html">Dashboard</a></li>
+                <li><a href="grade-report.html">Grade Report / Transcript</a></li>
+                <li><a href="request-review.html">Request Grade Review</a></li>
+                <li><a href="../auth/login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <!-- Instructions Section -->
+        <section>
+            <h2>Submit a Grade Discrepancy or Review</h2>
+            <p>If you believe there is an error in your recorded grade (such as a calculation mistake or missing assignment score), please fill out the form below. Your request will be sent directly to your course instructor and department head.</p>
+        </section>
+
+        <br>
+
+        <!-- Review Request Form -->
+        <section>
+            <form action="student-dashboard.html" method="GET">
+                
+                <div>
+                    <label for="review-course">Select Course:</label><br>
+                    <select id="review-course" name="course" required>
+                        <option value="">-- Choose Course --</option>
+                        <option value="cs101">CS101 - Introduction to Computer Science</option>
+                        <option value="se202">SE202 - Object-Oriented Programming (Java)</option>
+                        <option value="net201">NET201 - Computer Networks & Subnetting</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="assessment-type">Assessment Type:</label><br>
+                    <select id="assessment-type" name="assessment_type" required>
+                        <option value="">-- Choose Assessment --</option>
+                        <option value="assignment">Assignment</option>
+                        <option value="midterm">Midterm Exam</option>
+                        <option value="final">Final Exam</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="current-grade">Recorded Score / Grade:</label><br>
+                    <input type="text" id="current-grade" name="current_grade" placeholder="e.g., 27/30 or B+" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="reason">Reason for Review Request:</label><br>
+                    <textarea id="reason" name="reason" rows="6" cols="50" placeholder="Describe why you are requesting this review and provide any relevant details..." required></textarea>
+                </div>
+
+                <br>
+
+                <div>
+                    <button type="submit">Submit Review Request</button>
+                    <button type="reset">Clear Form</button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Grade Management System | Student Portal</p>
+    </footer>
+
+</body>
+</html>

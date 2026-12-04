@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enter Grades - Instructor Portal</title>
+</head>
+<body>
+
+    <!-- Header & Main Navigation -->
+    <header>
+        <h1>Enter Student Grades</h1>
+        <p>Logged in as: <strong>Dr. Smith</strong> | Department: <strong>Computer Science</strong></p>
+        <nav>
+            <ul>
+                <li><a href="instructor-dashboard.html">Dashboard</a></li>
+                <li><a href="enter-grades.html">Enter Grades</a></li>
+                <li><a href="grade-records.html">Grade Records</a></li>
+                <li><a href="../auth/login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <!-- Course & Semester Selection Form -->
+        <section>
+            <h2>Select Class Roster</h2>
+            <form action="enter-grades.html" method="GET">
+                <div>
+                    <label for="course">Select Course:</label><br>
+                    <select id="course" name="course" required>
+                        <option value="">-- Choose Course --</option>
+                        <option value="cs101" selected>CS101 - Introduction to Computer Science</option>
+                        <option value="cs202">CS202 - Data Structures & Algorithms</option>
+                    </select>
+                </div>
+                
+                <br>
+
+                <div>
+                    <label for="semester">Semester:</label><br>
+                    <select id="semester" name="semester" required>
+                        <option value="fall2026" selected>Fall 2026</option>
+                        <option value="spring2026">Spring 2026</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <div>
+                    <button type="submit">Load Roster</button>
+                </div>
+            </form>
+        </section>
+
+        <br>
+
+        <!-- Grade Entry Table Form -->
+        <section>
+            <h3>Roster: CS101 - Introduction to Computer Science</h3>
+            <form action="grade-records.html" method="GET">
+                <table border="1" cellpadding="8" cellspacing="0">
+                    <thead>
+                        <tr>
+                            <th>Student ID</th>
+                            <th>Student Name</th>
+                            <th>Assignment (20%)</th>
+                            <th>Midterm (30%)</th>
+                            <th>Final Exam (50%)</th>
+                            <th>Submission Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>STU-001</td>
+                            <td>Abebe Bikila</td>
+                            <td><input type="number" name="grade_assign_1" min="0" max="20" step="0.5" value="18" required></td>
+                            <td><input type="number" name="grade_mid_1" min="0" max="30" step="0.5" value="27" required></td>
+                            <td><input type="number" name="grade_final_1" min="0" max="50" step="0.5" value="45" required></td>
+                            <td><input type="checkbox" name="submitted_1" checked> Completed</td>
+                        </tr>
+                        <tr>
+                            <td>STU-002</td>
+                            <td>Almaz Ayana</td>
+                            <td><input type="number" name="grade_assign_2" min="0" max="20" step="0.5" value="16.5" required></td>
+                            <td><input type="number" name="grade_mid_2" min="0" max="30" step="0.5" value="25" required></td>
+                            <td><input type="number" name="grade_final_2" min="0" max="50" step="0.5" value="41" required></td>
+                            <td><input type="checkbox" name="submitted_2" checked> Completed</td>
+                        </tr>
+                    </tbody>
+                </table>
+                
+                <br>
+
+                <div>
+                    <button type="submit">Save & Submit Grades</button>
+                    <button type="reset">Reset Fields</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Grade Management System | Instructor Portal</p>
+    </footer>
+
+</body>
+</html>

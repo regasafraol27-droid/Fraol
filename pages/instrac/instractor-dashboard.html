@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instructor Dashboard - Student Grade Management System</title>
+</head>
+<body>
+
+    <!-- Header & Main Navigation -->
+    <header>
+        <h1>Instructor Portal Dashboard</h1>
+        <p>Logged in as: <strong>Dr. Smith</strong> | Department: <strong>Computer Science</strong></p>
+        <nav>
+            <ul>
+                <li><a href="instructor-dashboard.html">Dashboard</a></li>
+                <li><a href="enter-grades.html">Enter Grades</a></li>
+                <li><a href="grade-records.html">Grade Records</a></li>
+                <li><a href="../auth/login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <!-- Welcome & Overview -->
+        <section>
+            <h2>Instructor Overview</h2>
+            <p>Welcome back! Use this portal to manage your course rosters, input semester marks, and review grade submission statuses for your assigned classes.</p>
+        </section>
+
+        <br>
+
+        <!-- Assigned Courses Table -->
+        <section>
+            <h3>My Assigned Courses (Fall 2026)</h3>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Course Title</th>
+                        <th>Credit Hours</th>
+                        <th>Enrolled Students</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CS101</td>
+                        <td>Introduction to Computer Science</td>
+                        <td>3</td>
+                        <td>45</td>
+                        <td>Grades Open</td>
+                        <td>
+                            <a href="enter-grades.html">Enter Grades</a> | 
+                            <a href="grade-records.html">View Roster</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>CS202</td>
+                        <td>Data Structures & Algorithms</td>
+                        <td>4</td>
+                        <td>38</td>
+                        <td>Pending Final Submissions</td>
+                        <td>
+                            <a href="enter-grades.html">Enter Grades</a> | 
+                            <a href="grade-records.html">View Roster</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <br>
+
+        <!-- Pending Student Grade Review Requests -->
+        <section>
+            <h3>Pending Student Review Requests</h3>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Student Name</th>
+                        <th>Course</th>
+                        <th>Assessment</th>
+                        <th>Action Required</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>STU-001</td>
+                        <td>Abebe Bikila</td>
+                        <td>CS101</td>
+                        <td>Midterm Exam</td>
+                        <td><a href="enter-grades.html">Resolve Review</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Grade Management System | Instructor Portal</p>
+    </footer>
+
+</body>
+</html>

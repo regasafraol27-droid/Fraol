@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Student Grade Management System</title>
+</head>
+<body>
+
+    <!-- Header & Navigation back to home -->
+    <header>
+        <h1>SGMS Portal Login</h1>
+        <p><a href="../../index.html">&larr; Back to Home</a></p>
+    </header>
+
+    <hr>
+
+    <!-- Main Login Form Section -->
+    <main>
+        <section>
+            <h2>Sign In to Your Account</h2>
+            
+            <!-- Form points to different dashboards based on role selection (simulated) -->
+            <form action="../admin/admin-dashboard.html" method="GET">
+                
+                <div>
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" placeholder="name@university.edu" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="password">Password:</label><br>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="role">Select Portal Role:</label><br>
+                    <select id="role" name="role" required>
+                        <option value="">-- Choose Role --</option>
+                        <option value="admin">Administrator</option>
+                        <option value="instructor">Instructor</option>
+                        <option value="student">Student</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <div>
+                    <button type="submit">Log In</button>
+                </div>
+
+            </form>
+
+            <p>
+                <a href="forgot-password.html">Forgot your password?</a>
+            </p>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Grade Management System</p>
+    </footer>
+
+</body>
+</html>

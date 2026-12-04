@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Student Grade Management System</title>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header>
+        <h1>Administrator Portal Dashboard</h1>
+        <p>Logged in as: <strong>System Admin</strong></p>
+        <nav>
+            <ul>
+                <li><a href="admin-dashboard.html">Dashboard</a></li>
+                <li><a href="manage-students.html">Manage Students</a></li>
+                <li><a href="manage-instructors.html">Manage Instructors</a></li>
+                <li><a href="manage-courses.html">Manage Courses</a></li>
+                <li><a href="../auth/login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- System Overview Metrics -->
+        <section>
+            <h2>System Overview</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Metric</th>
+                        <th>Total Count</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Registered Students</strong></td>
+                        <td>1,250</td>
+                        <td>Active</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Assigned Instructors</strong></td>
+                        <td>45</td>
+                        <td>Active</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Active Courses</strong></td>
+                        <td>38</td>
+                        <td>Fall 2026 Semester</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Pending Grade Reviews</strong></td>
+                        <td>12</td>
+                        <td>Action Required</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <br>
+
+        <!-- Administrative Quick Links -->
+        <section>
+            <h2>Quick Actions</h2>
+            <ul>
+                <li><a href="manage-students.html">Add or update student enrollment records</a></li>
+                <li><a href="manage-instructors.html">Assign course instructors and departments</a></li>
+                <li><a href="manage-courses.html">Create new academic courses or edit credit hours</a></li>
+            </ul>
+        </section>
+
+        <br>
+
+        <!-- Recent Audit Log / System Activity -->
+        <section>
+            <h2>Recent System Activity</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Timestamp</th>
+                        <th>User Role</th>
+                        <th>Action Performed</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2026-11-11 14:30</td>
+                        <td>Instructor (Dr. Smith)</td>
+                        <td>Submitted final grades for CS101</td>
+                    </tr>
+                    <tr>
+                        <td>2026-11-11 11:15</td>
+                        <td>Admin</td>
+                        <td>Added new student (STU-003) to CS Department</td>
+                    </tr>
+                    <tr>
+                        <td>2026-11-10 09:45</td>
+                        <td>Student (STU-001)</td>
+                        <td>Submitted a grade review request for SE202</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Student Grade Management System | Admin Portal</p>
+    </footer>
+
+</body>
+</html>

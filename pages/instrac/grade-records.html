@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Records - Instructor Portal</title>
+</head>
+<body>
+
+    <!-- Header & Main Navigation -->
+    <header>
+        <h1>Submitted Grade Records</h1>
+        <p>Logged in as: <strong>Dr. Smith</strong></p>
+        <nav>
+            <ul>
+                <li><a href="instructor-dashboard.html">Dashboard</a></li>
+                <li><a href="enter-grades.html">Enter Grades</a></li>
+                <li><a href="grade-records.html">Grade Records</a></li>
+                <li><a href="../auth/login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <!-- Filter Section -->
+        <section>
+            <h2>View Course Grade History</h2>
+            <form action="grade-records.html" method="GET">
+                <label for="record-course">Select Course:</label>
+                <select id="record-course" name="course" required>
+                    <option value="cs101" selected>CS101 - Introduction to Computer Science</option>
+                    <option value="cs202">CS202 - Data Structures & Algorithms</option>
+                </select>
+                <button type="submit">Load Records</button>
+            </form>
+        </section>
+
+        <br>
+
+        <!-- Submitted Grades Summary Table -->
+        <section>
+            <h3>Finalized Grades: CS101 (Fall 2026)</h3>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Student ID</th>
+                        <th>Student Name</th>
+                        <th>Assignment (20%)</th>
+                        <th>Midterm (30%)</th>
+                        <th>Final (50%)</th>
+                        <th>Total Score</th>
+                        <th>Grade</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>STU-001</td>
+                        <td>Abebe Bikila</td>
+                        <td>18.0</td>
+                        <td>27.0</td>
+                        <td>45.0</td>
+                        <td>90.0</td>
+                        <td>A</td>
+                        <td>Submitted & Approved</td>
+                    </tr>
+                    <tr>
+                        <td>STU-002</td>
+                        <td>Almaz Ayana</td>
+                        <td>16.5</td>
+                        <td>25.0</td>
+                        <td>41.0</td>
+                        <td>82.5</td>
+                        <td>A-</td>
+                        <td>Submitted & Approved</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <br>
+
+        <section>
+            <h3>Export Options</h3>
+            <p><button onclick="window.print()">Print Official Grade Sheet</button></p>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Grade Management System | Instructor Portal</p>
+    </footer>
+
+</body>
+</html>

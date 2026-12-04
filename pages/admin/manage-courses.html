@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manage Courses - Admin Portal</title>
+</head>
+<body>
+
+    <!-- Header & Main Navigation -->
+    <header>
+        <h1>Course Management</h1>
+        <p>Logged in as: <strong>System Admin</strong></p>
+        <nav>
+            <ul>
+                <li><a href="admin-dashboard.html">Dashboard</a></li>
+                <li><a href="manage-students.html">Manage Students</a></li>
+                <li><a href="manage-instructors.html">Manage Instructors</a></li>
+                <li><a href="manage-courses.html">Manage Courses</a></li>
+                <li><a href="../auth/login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <!-- Form to Add New Course -->
+        <section>
+            <h2>Create New Course</h2>
+            <form action="manage-courses.html" method="GET">
+                
+                <div>
+                    <label for="course-code">Course Code:</label><br>
+                    <input type="text" id="course-code" name="course_code" placeholder="e.g., CS301" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="course-title">Course Title:</label><br>
+                    <input type="text" id="course-title" name="course_title" placeholder="e.g., Operating Systems" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="credit-hours">Credit Hours:</label><br>
+                    <input type="number" id="credit-hours" name="credit_hours" min="1" max="6" value="3" required>
+                </div>
+
+                <br>
+
+                <div>
+                    <label for="department">Department:</label><br>
+                    <select id="department" name="department" required>
+                        <option value="">-- Select Department --</option>
+                        <option value="cs">Computer Science</option>
+                        <option value="se">Software Engineering</option>
+                        <option value="net">Information Networks</option>
+                    </select>
+                </div>
+
+                <br>
+
+                <div>
+                    <button type="submit">Create Course</button>
+                    <button type="reset">Clear</button>
+                </div>
+
+            </form>
+        </section>
+
+        <br>
+
+        <!-- Active Courses Table -->
+        <section>
+            <h2>Active Courses Roster</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Course Title</th>
+                        <th>Credit Hours</th>
+                        <th>Department</th>
+                        <th>Assigned Instructor</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CS101</td>
+                        <td>Introduction to Computer Science</td>
+                        <td>3</td>
+                        <td>Computer Science</td>
+                        <td>Dr. Smith</td>
+                        <td>
+                            <a href="#">Edit</a> | 
+                            <a href="#">Assign Instructor</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>SE202</td>
+                        <td>Object-Oriented Programming (Java)</td>
+                        <td>4</td>
+                        <td>Software Engineering</td>
+                        <td>Dr. Kebede</td>
+                        <td>
+                            <a href="#">Edit</a> | 
+                            <a href="#">Assign Instructor</a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Grade Management System | Admin Portal</p>
+    </footer>
+
+</body>
+</html>

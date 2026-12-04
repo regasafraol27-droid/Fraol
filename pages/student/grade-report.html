@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Report - Student Portal</title>
+</head>
+<body>
+
+    <!-- Header & Main Navigation -->
+    <header>
+        <h1>Student Grade Report</h1>
+        <p>Student: <strong>Abebe Bikila</strong> | ID: <strong>STU-001</strong> | Department: <strong>Computer Science</strong></p>
+        <nav>
+            <ul>
+                <li><a href="student-dashboard.html">Dashboard</a></li>
+                <li><a href="grade-report.html">Grade Report / Transcript</a></li>
+                <li><a href="request-review.html">Request Grade Review</a></li>
+                <li><a href="../auth/login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <!-- Semester Selection Filter -->
+        <section>
+            <h2>Semester Academic Transcript</h2>
+            <form action="grade-report.html" method="GET">
+                <label for="semester-select">Select Term:</label>
+                <select id="semester-select" name="semester">
+                    <option value="fall2026" selected>Fall 2026</option>
+                    <option value="spring2026">Spring 2026</option>
+                    <option value="fall2025">Fall 2025</option>
+                </select>
+                <button type="submit">Filter</button>
+            </form>
+        </section>
+
+        <br>
+
+        <!-- Grade Breakdown Table -->
+        <section>
+            <h3>Fall 2026 Performance Breakdown</h3>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <thead>
+                    <tr>
+                        <th>Course Code</th>
+                        <th>Course Name</th>
+                        <th>Credit Hours</th>
+                        <th>Assignment (20%)</th>
+                        <th>Midterm (30%)</th>
+                        <th>Final (50%)</th>
+                        <th>Total Score</th>
+                        <th>Letter Grade</th>
+                        <th>Grade Point</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CS101</td>
+                        <td>Introduction to Computer Science</td>
+                        <td>3</td>
+                        <td>18.0</td>
+                        <td>27.0</td>
+                        <td>45.0</td>
+                        <td>90.0</td>
+                        <td>A</td>
+                        <td>4.00</td>
+                    </tr>
+                    <tr>
+                        <td>SE202</td>
+                        <td>Object-Oriented Programming (Java)</td>
+                        <td>4</td>
+                        <td>16.5</td>
+                        <td>25.0</td>
+                        <td>41.0</td>
+                        <td>82.5</td>
+                        <td>A-</td>
+                        <td>3.75</td>
+                    </tr>
+                    <tr>
+                        <td>NET201</td>
+                        <td>Computer Networks & Subnetting</td>
+                        <td>3</td>
+                        <td>19.0</td>
+                        <td>28.5</td>
+                        <td>47.0</td>
+                        <td>94.5</td>
+                        <td>A+</td>
+                        <td>4.00</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th colspan="2" align="right">Total Credit Hours:</th>
+                        <td>10</td>
+                        <th colspan="5" align="right">Semester GPA:</th>
+                        <td>3.90</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <br>
+
+        <!-- Print & Export Options -->
+        <section>
+            <h3>Actions</h3>
+            <ul>
+                <li><button onclick="window.print()">Print Grade Report</button></li>
+                <li><a href="request-review.html">Disagree with a grade? Request a Review</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <hr>
+
+    <footer>
+        <p>&copy; 2026 Student Grade Management System | Student Portal</p>
+    </footer>
+
+</body>
+</html>
